@@ -9,7 +9,7 @@ ConsoleCommander **is a class library** that can help repeatedly (and so, simply
 - it's no testing framework.
 - it doesn't reflect your code.
 - it doesn't do anything 'intelligent' on its own.
-- it's no management tool.
+- it's no management tool (by itself, bu tyou can make it).
 
 ### How it was usefull
 * Commanders have been usefull in tracing and debugging applications that were complex, messy and/or opaque.
