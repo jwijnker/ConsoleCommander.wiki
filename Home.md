@@ -11,8 +11,10 @@ ConsoleCommander **is a class library** that can help repeatedly (and so, simply
 - it doesn't do anything 'intelligent' on its own.
 - it's no management tool.
 
-**How it was usefull**
-Commanders have been usefull in tracing and debugging applications that were complex, messy and/or opaque.
-Getting more insights by quickly projecting data from your application.
-Also, having to repeatedly execute (complex) tasks on multiple environments without having to do it all manully.
-All of this using the existing code in your application and custom code used in your commanders. For some of these specific tasks you don't have to make changes in the code base of your application, but have it al organised in a project aside of it.
+### How it was usefull
+* Commanders have been usefull in tracing and debugging applications that were complex, messy and/or opaque.
+* Getting more insights by quickly projecting data from your application.
+* Also, having to repeatedly execute (complex) tasks on multiple environments without having to do it all manully.
+* All logging from your application is visible/usable.
+
+All of this using the existing code in your application and custom code used in your commanders. So there is no need to make changes in the code base of your application, but have it al organised in a project aside of it.
